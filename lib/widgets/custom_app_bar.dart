@@ -4,7 +4,6 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   const CustomAppBar({
     super.key,
     required this.title, this.actions, required backgroundColor,
-    // REMOVED: titleColor and backgroundColor from constructor
   });
 
 

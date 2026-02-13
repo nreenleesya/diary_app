@@ -28,9 +28,9 @@ class MyApp extends StatelessWidget {
     final themeProvider = Provider.of<ThemeProvider>(context);
 
     return MaterialApp(
-      title: 'My Journal', // Updated title
-      theme: AppThemes.lightTheme, // Use your defined light theme
-      darkTheme: AppThemes.darkTheme, // Use your defined dark theme
+      title: 'My Journal', 
+      theme: AppThemes.lightTheme, //  defined light theme
+      darkTheme: AppThemes.darkTheme, //  defined dark theme
       themeMode: themeProvider.themeMode, // Control theme mode via ThemeProvider
       // Pass the toggleTheme function to AuthScreen
       home: AuthScreen(onToggleTheme: themeProvider.toggleTheme),

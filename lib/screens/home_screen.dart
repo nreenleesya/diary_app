@@ -12,7 +12,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:uuid/uuid.dart';
 import 'package:provider/provider.dart';
-import 'package:diary_app/utils/themes_provider.dart'; // Import your ThemeProvider
+import 'package:diary_app/utils/themes_provider.dart'; // Import ThemeProvider
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key, this.onToggleTheme});
@@ -179,9 +179,8 @@ class _EntriesListState extends State<EntriesList> {
 
     try {
       const String appId = 'default-app-id';
-      // Corrected Firestore path to match EntryScreen
       final DocumentReference entryDocRef = _firestore
-          .collection('artifacts') // Corrected from 'Entries '
+          .collection('artifacts') 
           .doc(appId)
           .collection('users')
           .doc(_userId!)
@@ -233,9 +232,8 @@ class _EntriesListState extends State<EntriesList> {
     }
 
     const String appId = 'default-app-id';
-    // Corrected Firestore path to match EntryScreen
     final CollectionReference diaryCollection = _firestore
-        .collection('artifacts') // Corrected from 'Entries'
+        .collection('artifacts') 
         .doc(appId)
         .collection('users')
         .doc(_userId!)

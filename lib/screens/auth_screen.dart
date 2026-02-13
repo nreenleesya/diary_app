@@ -96,7 +96,6 @@ class _AuthScreenState extends State<AuthScreen> {
     final hintColor = Theme.of(context).hintColor;
 
     return Scaffold(
-      // Removed hardcoded backgroundColor: Colors.white, to inherit from theme
       body: SingleChildScrollView(
         child: Padding(
           padding: const EdgeInsets.all(30.0),
@@ -110,7 +109,7 @@ class _AuthScreenState extends State<AuthScreen> {
                 'Welcome Back!',
                 style: Theme.of(context).textTheme.displayLarge?.copyWith(
                       fontWeight: FontWeight.bold,
-                      color: Theme.of(context).colorScheme.primary, // Use theme primary color
+                      color: Theme.of(context).colorScheme.primary, 
                     ),
               ),
               const SizedBox(height: 8),
@@ -159,7 +158,7 @@ class _AuthScreenState extends State<AuthScreen> {
                   child: Text(
                     'Forgot Password?',
                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                          color: Theme.of(context).colorScheme.primary, // Use theme primary color
+                          color: Theme.of(context).colorScheme.primary, 
                           fontWeight: FontWeight.bold,
                         ),
                   ),
@@ -209,7 +208,7 @@ class _AuthScreenState extends State<AuthScreen> {
                     child: Text(
                       'Sign Up',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                            color: Theme.of(context).colorScheme.primary, // Use theme primary color
+                            color: Theme.of(context).colorScheme.primary, 
                             fontWeight: FontWeight.bold,
                           ),
                     ),

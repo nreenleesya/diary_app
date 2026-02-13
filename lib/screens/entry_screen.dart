@@ -93,14 +93,13 @@ class _EntryScreenState extends State<EntryScreen> {
       final String? currentMood = _mood;
 
       try {
-        // Corrected Firestore path to match EntriesList and Canvas recommendations
-        const String appId = 'default-app-id'; // Use 'default-app-id' or your actual __app_id
+        const String appId = 'default-app-id'; 
         final CollectionReference diaryCollection = _firestore
-            .collection('artifacts') // Corrected: Start with 'artifacts'
-            .doc(appId)              // Corrected: Include appId document
-            .collection('users')     // Corrected: Include 'users' collection
-            .doc(_userId!)           // Corrected: Include userId document
-            .collection('diary_entries'); // Corrected: Use 'diary_entries' as the final collection
+            .collection('artifacts') 
+            .doc(appId)             
+            .collection('users')    
+            .doc(_userId!)           
+            .collection('diary_entries'); 
 
         if (widget.entry == null) {
           final String newId = const Uuid().v4();
